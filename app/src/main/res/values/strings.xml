@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lesson Completed Broadcast</string>
+    <string name="lesson_japanese">第31課</string>
+    <string name="lesson_title">Bài học 31</string>
+    <string name="word_count">%1$d từ vựng</string>
+    <string name="complete_lesson">Hoàn thành bài học</string>
+    <string name="lesson_completed">Đã hoàn thành %1$d từ vựng!</string>
+</resources>
